@@ -182,6 +182,7 @@
         "Application design"
       ],
       "evidence": [
+        "certificate:bnsp-programmer",
         "experience:akatrust-web-intern",
         "certificate:gunadarma-csharp-intermediate",
         "certificate:gunadarma-javascript-fundamental",
@@ -244,6 +245,15 @@
       "issued": "2026-05",
       "credentialId": "03733/H8/CSR/MBA2/V/2026",
       "file": "/certificates/hacktiv8-llm-gemini-api.pdf"
+    },
+    {
+      "id": "bnsp-programmer",
+      "group": "Technical",
+      "title": "Certificate of Competence – Programmer (BNSP)",
+      "issuer": "BNSP · LSP Universitas Gunadarma",
+      "issued": "2026-07",
+      "credentialId": "62019 2514 5 0026214 2026",
+      "file": "/certificates/bnsp-programmer-certificate.pdf"
     },
     {
       "id": "gunadarma-application-implementation-development",
