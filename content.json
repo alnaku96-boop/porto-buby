@@ -5,9 +5,9 @@
   },
   "profile": {
     "name": "Silfi Ardila Putri",
-    "role": "Product Manager",
+    "role": "Product Owner",
     "headline": "Junior Product Manager | PM Intern @ Mepo (Best Award) | Product Strategy · Product Discovery · Requirements & PRD · Business Analysis · Data-Driven (SQL) · AI/LLM Tools | Informatics @ Universitas Gunadarma",
-    "valueProposition": "Product Manager with a QA and engineering foundation, turning user problems into clear, measurable product solutions.",
+    "valueProposition": "Product Owner with a Product Manager and QA foundation, turning user needs into clear user stories and well-tested features",
     "location": "Depok, West Java, Indonesia",
     "education": {
       "school": "Universitas Gunadarma",
@@ -38,9 +38,10 @@
     }
   ],
   "about": [
-    "Product Manager with hands-on experience as a Product Manager Intern at Mepo (PT. Multi Kreasi Travel Indo), where I was recognized with the Best Award. I focus on turning user problems into clear, measurable product solutions.",
-    "At Mepo (March – October 2026), I defined product requirements, translated user needs into clear specifications, and drove feature development through cross-functional collaboration with engineering and stakeholders, always with a user-centric approach to improving the experience.",
-    "What I enjoy most about product management is the full loop: understanding who the users are, defining the problem worth solving, prioritizing what to build, and measuring whether it actually worked."
+    "Aspiring Product Owner with hands-on experience as a Product Manager Intern at Mepo (PT. Multi Kreasi Travel Indo), where I received the Best Award for strategic thinking, a user-centric approach, and cross-functional collaboration. I focus on turning user needs into clear user stories and well-tested features.",
+    "At Mepo (March – October 2026), I ran product discovery and product research, analyzed user and business needs, and documented requirements and feature flows as PRDs, user stories, and acceptance criteria that engineering could build from. I managed the backlog in Jira, coordinated with engineering, design, and stakeholders throughout development, and took part in client meetings and B2B partnership exploration.",
+    "Before that, as a QA Engineer Intern at Mepo (December 2025 – March 2026), I designed test cases and test scenarios, ran manual and regression testing, and conducted User Acceptance Testing (UAT) to confirm features met business requirements before release. I validated REST APIs with Swagger UI and Postman, traced frontend-backend issues with Chrome DevTools, and logged defects in Jira with clear reproduction steps and evidence. That background helps me write requirements and acceptance criteria that are testable and catch edge cases early.",
+    "What I enjoy most about product ownership is the full loop: understanding who the users are, defining the problem worth solving, prioritizing what to build, and validating that it works. I also hold a BNSP Programmer certification, which helps me communicate clearly with technical teams."
   ],
   "howIWork": {
     "source": "Stages map to the assessment areas on the Mepo PM and QA internship certificates; anchors point to sections of content/case-study-mepo.md",
